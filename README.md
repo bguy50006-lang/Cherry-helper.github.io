@@ -1,1 +1,1 @@
-# Cherry-helper.github.io
+# Cherry-helper.cdn.cloudflare.net
